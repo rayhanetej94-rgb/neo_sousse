@@ -1,0 +1,10 @@
+uuid_capteur,grandeur,horodatage,valeur,unite,motif
+c1ce953d-d60b-e012-0aa1-423af1b8d987,NO2,2026-12-26T16:28:00+01:00,,µg/m³,valeur manquante ou non numérique
+5050d492-4f10-e2a2-b642-fae4e88e7beb,NO2,2026-12-26T16:28:00+01:00,,µg/m³,valeur manquante ou non numérique
+3a7d62fc-cb51-4a74-d754-9f53a29aa914,ECLAIREMENT,2026-12-26T16:43:00+01:00,,lux,valeur manquante ou non numérique
+54bfeca8-5236-6550-6408-75f345105dc8,REMPLISSAGE,2026-12-26T16:28:00+01:00,-56.78,%,valeur négative
+01b02497-5a72-d91f-bcfc-0788f74419ed,DEBIT,2026-12-26T16:43:00+01:00,,véh/h,valeur manquante ou non numérique
+f635553c-7a3c-15cb-5be3-e71e27c98aa7,PM10,2026-12-26T16:58:00+01:00,,µg/m³,valeur manquante ou non numérique
+00000000-0000-0000-0000-000000000000,PM25,2026-12-26T17:13:00+01:00,12,µg/m³,capteur inconnu ou grandeur incompatible
+d346d27a-c12b-33ef-1e21-a594de065d62,REMPLISSAGE,2026-12-26T16:43:00+01:00,,%,valeur manquante ou non numérique
+5050d492-4f10-e2a2-b642-fae4e88e7beb,NO2,2026-12-26T16:58:00+01:00,,µg/m³,valeur manquante ou non numérique
